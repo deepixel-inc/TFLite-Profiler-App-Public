@@ -2,9 +2,11 @@
 
 **TFLite Profiler** runs a `.tflite` model repeatedly on your phone to measure inference time, throughput, CPU usage, and changes in memory use. Use it to check whether a model can keep up with a target frame rate or to compare CPU and GPU performance on the same device.
 
-**[Download the Android APK · v0.1.0](https://github.com/deepixel-inc/TFLite-Profiler-App-Public/releases/tag/v0.1.0)** · Requires Android 8.0 or later
+**[Download the Android APK · v0.1.1](https://github.com/deepixel-inc/TFLite-Profiler-App-Public/releases/tag/v0.1.1)** · Requires Android 8.0 or later
 
-For most modern Android phones, install the **[arm64-v8a APK](https://github.com/deepixel-inc/TFLite-Profiler-App-Public/releases/download/v0.1.0/Deepixel-TFLite-Profiler-arm64-v8a.apk)**. Choose `armeabi-v7a` for 32-bit ARM devices or `x86_64` for 64-bit x86 devices and emulators.
+For most modern Android phones, install the **[arm64-v8a APK](https://github.com/deepixel-inc/TFLite-Profiler-App-Public/releases/download/v0.1.1/Deepixel-TFLite-Profiler-arm64-v8a.apk)**. Choose `armeabi-v7a` for 32-bit ARM devices or `x86_64` for 64-bit x86 devices and emulators.
+
+**Upgrading from v0.1.0?** Android installs v0.1.1 as a separate app because the package name changed. Your previous settings won’t carry over.
 
 The screenshots below show the built-in sample model running on a Galaxy S22.
 
@@ -128,4 +130,4 @@ The app omits CPU usage percentages when the measured run lasts less than 10 ms.
 
 ### What should I do if the model fails to run?
 
-Try the built-in sample first, then run your own model with **CPU Only**. Version 0.1.0 supports a single input tensor of type `FLOAT32`, `INT32`, `UINT8`, or `INT64`. It does not support `INT8` inputs or multiple input tensors. If only GPU mode fails, use CPU Only or XNNPACK.
+Try the built-in sample first, then run your own model with **CPU Only**. Version 0.1.1 supports a single input tensor of type `FLOAT32`, `INT32`, `UINT8`, or `INT64`. It does not support `INT8` inputs or multiple input tensors. If only GPU mode fails, use CPU Only or XNNPACK.
