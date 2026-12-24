@@ -6,6 +6,8 @@
 
 For most modern Android phones, install the **[arm64-v8a APK](https://github.com/deepixel-inc/TFLite-Profiler-App-Public/releases/download/v1.0.0/Deepixel-TFLite-Profiler-arm64-v8a.apk)**. Choose `armeabi-v7a` for 32-bit ARM devices or `x86_64` for 64-bit x86 devices and emulators.
 
+**[Join the iOS beta on TestFlight](https://testflight.apple.com/join/xm2pMVJj)**
+
 The screenshots below show the built-in sample model running on a Galaxy S22.
 
 ## 1. Run your first benchmark
